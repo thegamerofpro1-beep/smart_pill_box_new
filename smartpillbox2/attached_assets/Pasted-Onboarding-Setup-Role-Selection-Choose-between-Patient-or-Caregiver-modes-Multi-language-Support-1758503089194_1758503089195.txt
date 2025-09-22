@@ -1,0 +1,87 @@
+Onboarding & Setup
+
+Role Selection: Choose between Patient or Caregiver modes
+Multi-language Support: English, Chinese (中文), and Bahasa Melayu
+Device Pairing: Connect via product number or QR code scanning
+Permissions Setup: Configure notifications, Bluetooth, and internet access
+Quick Medication Setup: Add your first medication during initial setup
+
+Medication Management
+
+Today's Medications View: See all daily medications in a grid layout
+Medication Tracking: Mark pills as taken/not taken with visual status indicators
+Dosage Information: Display medication name, dosage, and scheduled times
+Compartment Assignment: Organize medications by physical compartments (1-4)
+Manual Recording: Manually log medication intake
+Expiry Date Tracking: Monitor medication expiration dates
+
+Smart Monitoring
+
+Real-time Environment Monitoring:
+
+Temperature tracking with trend indicators
+Humidity level monitoring
+
+
+Automatic Intake Detection: Records when pill box lid is opened
+Next Dose Countdown: Shows time until next scheduled medication
+Device Connectivity Status: Bluetooth connection status with smart pill box
+
+AI Health Guardian
+
+Overall Safety Score: 85/100 health rating with trend analysis
+Personalized Health Insights: AI-generated observations about medication patterns
+Category Breakdown: Separate scores for Medication (95%), Environment (70%), and Compliance (90%)
+Intelligent Alerts: AI detects missed doses and environmental concerns
+Health Reports: Comprehensive AI analysis with suggestions
+Pattern Recognition: Identifies medication adherence patterns
+
+Notifications & Alerts
+
+Smart Reminders: Automated medication time notifications
+AI Health Alerts: Warnings for missed doses or concerning patterns
+Environment Alerts: High temperature or humidity warnings
+Visual Indicators: Color-coded status updates and badges
+Customizable Notifications: User-controlled notification preferences
+
+History & Analytics
+
+Medication History: Complete log of taken/missed medications
+Automatic vs Manual Tracking: Distinguishes between detection methods
+Adherence Analysis: Percentage-based compliance tracking per medication
+Timeline View: Chronological history with timestamps
+Export Functionality: PDF report generation
+Filtering Options: Sort and filter historical data
+
+Multi-User Features
+
+Patient Mode: Individual medication management
+Caregiver Mode: Monitor and manage medications for others
+Data Sharing: Export reports for healthcare providers
+Role-based Interface: Different views based on user type
+
+Settings & Customization
+
+Profile Management: User account settings
+Language Switching: Change interface language anytime
+Notification Controls: Customize alert preferences
+Privacy Settings: Control data sharing and permissions
+Device Management: Manage Bluetooth connections
+AI Toggle: Enable/disable AI Health Guardian features
+
+Data Management
+
+Cloud Sync: Data synchronization across devices
+Data Export: Export medication data and reports
+Privacy Controls: Manage data sharing preferences
+Backup & Restore: Secure data backup functionality
+
+Technical Features
+
+Offline Functionality: Core features work without internet
+Real-time Updates: Live time display and medication countdowns
+Responsive Design: Optimized for mobile devices
+Cross-platform Compatibility: Works on different mobile platforms
+Secure Data Handling: Privacy-focused data management
+
+This comprehensive app essentially transforms a traditional pill organizer into an intelligent health management system that combines hardware monitoring with AI-powered insights to improve medication adherence and safety.
